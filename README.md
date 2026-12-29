@@ -55,6 +55,7 @@ Both sell everyday consumer goods in India, including hair oil and personal care
 
 ## Limits
 
+- Share prices are fixed at 23 December 2026 and have moved since.
 - 100% is bought in one step. A real deal would need shareholder, SEBI and competition approval.
 - Marico's cash is as at 30 September 2026. It bought more of Plix in October, so less cash may be available now.
 - The write-up of Emami's assets is a guess. A real deal needs a valuer.
@@ -62,9 +63,17 @@ Both sell everyday consumer goods in India, including hair oil and personal care
 - The forecast is simple: last year's seasonal pattern, then 10% yearly growth.
 - EPS is not value. An accretive deal can still be overpriced.
 
+## Possible future updates
+
+- **Refresh the prices.** Update both share prices and Marico's cash after the next quarterly results.
+- **Test Marico's share price.** Add a table showing how EPS changes if its price falls, since most of the deal is paid in shares.
+- **Combine the balance sheets.** Add a full balance sheet for the two companies after the deal.
+- **Repay the debt.** Let the forecast use yearly cash flow to pay down the loan, instead of keeping it flat.
+- **Check the value.** Add a DCF of Emami to test whether ₹510 a share is a fair price.
+
 ## Sources
 
-Share prices are the 23 December 2026 close. Every input has its source beside it in the workbook.
+Share prices are the 23 December 2026 close, with Marico rounded to the nearest rupee. The price pages are live, so they now show later prices. Every input has its source beside it in the workbook.
 
 1. [Marico FY26 results](https://nsearchives.nseindia.com/corporate/marico_05052026141602_Seint.pdf)
 2. [Marico H1 FY27 results](https://nsearchives.nseindia.com/corporate/marico_02112026153942_Outcome.pdf)
@@ -72,7 +81,7 @@ Share prices are the 23 December 2026 close. Every input has its source beside i
 4. [Emami FY26 results](https://nsearchives.nseindia.com/corporate/EMAMILTD2_21052026135901_Outcome_of_BM_Q4_Final_signed.pdf)
 5. [Emami Q2 FY27 presentation](https://nsearchives.nseindia.com/corporate/EMAMILTD2_05112026135709_Press_Release_and_Investor_Presentation_Q2_signed.pdf)
 6. [Emami buyback closure](https://nsearchives.nseindia.com/corporate/EMAMILTD2_09102026195638_SE_Intimation_Closure_of_Buyback.pdf)
-7. Prices and share count: [Screener](https://www.screener.in/company/MARICO/consolidated/), [Yahoo Finance](https://finance.yahoo.com/quote/EMAMILTD.NS/), [Emkay](https://www.emkayglobal.com/company-info/shareholding/marico-ltd)
+7. Prices and share count: [Screener](https://www.screener.in/company/MARICO/consolidated/), [Investing.com](https://in.investing.com/equities/marico-historical-data), [Yahoo Finance](https://finance.yahoo.com/quote/EMAMILTD.NS/), [Emkay](https://www.emkayglobal.com/company-info/shareholding/marico-ltd)
 8. Interest rates: [GWC India](https://www.gwcindia.in/blog/rbi-december-2026-monetary-policy-investor-impact/), [India Macro Indicators](https://indiamacroindicators.co.in/economic-indicators/10-year-credit-spread-aaa-rated-bonds-g-sec)
 
 The method follows rareliquid's [How to Build Accretion Dilution Models](https://www.youtube.com/watch?v=LK4e89zC7oI).
